@@ -52,4 +52,4 @@
 - IBM: Getting Started with Artificial Intelligence
 - HackerRank: Python (Basic)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d2ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
+<img src="./header.svg" width="100%" alt="Rengaraj S, AI and Data Science" />type=waving&color=0:00d2ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
