@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d2ff&height=220&section=header&text=RENGARAJ%20S&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science&descAlignY=58" width="100%" alt="Rengaraj S, AI and Data Science" />
+<img src="./header.svg" width="100%" alt="Rengaraj S, AI and Data Science" />type=waving&color=0:0f0c29,50:302b63,100:00d2ff&height=220&section=header&text=RENGARAJ%20S&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science&descAlignY=58" width="100%" alt="Rengaraj S, AI and Data Science" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=800&color=00D2FF&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Engineer+in+the+making;Computer+Vision+%7C+NLP+%7C+RAG;Data+Analytics+%7C+IoT;Open+to+entry-level+roles" alt="Typing animation of focus areas" />
 
