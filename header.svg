@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220">
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #fff; text-anchor: middle; }
+    .line { stroke: #00d2ff; stroke-width: 3; stroke-dasharray: 120 780; animation: scan 3s linear infinite; }
+    .dot { fill: #00d2ff; animation: blink 2s ease-in-out infinite; }
+    @keyframes scan { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+    @keyframes blink { 50% { opacity: 0.15; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.6" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#005f87"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <circle class="dot" cx="80" cy="60" r="4"/>
+  <circle class="dot" cx="820" cy="70" r="6" style="animation-delay:.7s"/>
+  <circle class="dot" cx="760" cy="170" r="3" style="animation-delay:1.3s"/>
+  <text x="450" y="108" font-size="56" font-weight="700" letter-spacing="6">RENGARAJ S</text>
+  <text x="450" y="152" font-size="22" letter-spacing="3">AI &amp; DATA SCIENCE</text>
+  <line class="line" x1="0" y1="190" x2="900" y2="190"/>
+</svg>
